@@ -66,37 +66,6 @@
   <url><loc>https://drivers.mybonus.ca/gu/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://drivers.mybonus.ca/bn/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://drivers.mybonus.ca/de/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drivers.mybonus.ca/phone-plan.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/am/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ar/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/bn/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/de/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/el/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/es/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/fa/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/fr/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/gu/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/he/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/hi/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/id/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/it/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ja/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ko/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/nl/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/pa/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/pl/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/pt/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ro/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ru/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ta/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/th/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/tl/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/tr/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/uk/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/ur/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/vi/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/zh-hans/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/zh-hant/phone-plan</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://drivers.mybonus.ca/topcashback.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://drivers.mybonus.ca/zh-hant/topcashback</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://drivers.mybonus.ca/wealthsimple.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -105,35 +74,4 @@
   <url><loc>https://drivers.mybonus.ca/rakuten.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://drivers.mybonus.ca/zh-hant/rakuten</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://drivers.mybonus.ca/ja/rakuten</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/am/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ar/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/bn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/de/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/el/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/es/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/fa/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/fr/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/gu/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/he/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/hi/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/id/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/it/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ja/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ko/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/nl/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/pa/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/pl/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/pt/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ro/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ru/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ta/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/th/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/tl/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/tr/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/uk/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/ur/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/vi/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/zh-hans/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://drivers.mybonus.ca/superpatch/zh-hant/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
