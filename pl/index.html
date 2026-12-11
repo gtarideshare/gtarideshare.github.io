@@ -107,7 +107,7 @@ footer a{color:#fff}
 }
 @media(min-width:901px){.mbclose{display:none}}
 </style>
-</head>
+<!-- pwa-v1 --><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#014c2e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/svg+xml" href="/icon-192.svg"><link rel="apple-touch-icon" href="/icon-192.svg"><link rel="stylesheet" href="../mb.css"></head>
 <body>
 <header>
 <div class="brand">🚗 GTA Rideshare Drivers</div>
@@ -212,5 +212,5 @@ footer a{color:#fff}
 <!--cross-links--><nav aria-label="Nasze inne strony" style="margin-top:14px"><p style="margin:0 0 6px"><strong>Nasze inne strony</strong></p><p style="margin:0"><a href="https://mybonus.ca/pl/">MyBonus.ca — kanadyjskie przewodniki oszczędzania</a> · <a href="https://superpatch.mybonus.ca/pl/">Super Patch Markham</a> · <a href="https://tours.mybonus.ca/pl/">GTA Private Car Tours — prywatne wycieczki samochodowe z Toronto</a> · <a href="https://phone.mybonus.ca/pl/">Tani plan telefoniczny</a> · <a href="https://cashback.mybonus.ca/pl/">Cashback.mybonus.ca — Porównaj serwisy cashback</a> · <a href="https://www.youtube.com/@SleepDriftASMRsounds">SleepDrift ASMR — dźwięki do snu na YouTube</a></p></nav><!--/cross-links-->
 </footer>
 <script>(function(){var b=document.querySelector('.mbburger'),n=document.querySelector('.mbnav');if(!b||!n)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a,.mbclose'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
-</body>
+<!-- pwa-v1 --><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script><script src="../mb.js" defer></script></body>
 </html>
