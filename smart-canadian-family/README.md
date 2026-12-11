@@ -14,6 +14,6 @@ One page with every referral code and bonus our family actually uses in Canada, 
 | TopCashback | `/topcashback/` | `/zh-hant/topcashback/` | — |
 | No-fee banks (Tangerine · EQ · Neo) | `/banks/` | `/zh-hant/banks/` | — |
 
-Public Mobile plans are covered on the long-running phone-plan page: https://drivers.mybonus.ca/phone-plan.html
+Public Mobile plans are covered on the long-running phone-plan page: https://phone.mybonus.ca/
 
 All amounts were checked against each provider's official terms on 2026-12-08. Offers change — confirm the live terms before signing up. This is an independent guide site, not affiliated with any provider listed.
