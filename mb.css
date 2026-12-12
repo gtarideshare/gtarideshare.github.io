@@ -119,3 +119,6 @@ body .hero a:not(.btn),body header a:not(.btn),body footer a:not(.btn){color:#A7
 body .hero .card a:not(.btn),body .hero .warn a:not(.btn){color:#0B6B4F!important}
 html,body{overflow-x:clip!important;overflow-y:visible!important;height:auto!important;position:static!important}
 img{max-width:100%!important;height:auto}
+
+/* green-filled-white-final */
+html body .actions a,html body a.btn,html body .btn,html body button.btn,html body .copybtn{color:#ffffff!important}
