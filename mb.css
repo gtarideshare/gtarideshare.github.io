@@ -83,3 +83,6 @@ html,body{overflow:visible!important;height:auto!important;position:static!impor
 input,select,textarea{color:#16283C!important;background-color:#fff!important}
 .langpick{color:#fff!important;background-color:#12325E!important}
 header select:not(.langpick){color:#16283C!important;background-color:#fff!important}
+
+a.btn,.btn,.btn *,button,.actions a{color:#fff!important}
+a.btn.lyft{background:#D80086!important}a.btn.hopp{background:#0A8A5F!important}a.btn.uber{background:#000!important}
