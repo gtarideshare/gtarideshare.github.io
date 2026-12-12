@@ -40,3 +40,17 @@ footer{background:var(--navy);color:#DCE6F0;padding:28px 20px}footer a{color:#ff
 /* mbnav-clean */
 html,body{overflow:visible;-webkit-overflow-scrolling:touch}
 img,table,iframe{max-width:100%}
+
+/* contrast-audit 20261211c + scroll fix */
+html,body{overflow:visible!important;height:auto!important;position:static!important;touch-action:auto!important}
+.hero,header,footer,.dark,[class*=hero]{color:#E8EEF5}
+.hero p,.hero li,.hero span,header p,footer p{color:#E8EEF5!important}
+.hero h1,.hero h2,.hero h3,header h1,footer h2{color:#fff!important}
+.hero a:not(.btn),header a,footer a{color:#fff!important}
+.mbburger{color:#fff!important;background:transparent!important}
+.eyebrow,[class*=eyebrow]{color:#5EEAD4!important}
+.brand .red,.markham,[style*="color:#c0392b"],[style*="color:red"]{color:#FCA5A5!important}
+.card,.mbsec,section{color:#16283C}
+.card p,.mbsec p{color:#334155}
+
+header strong{color:#FBBF24!important}.hero *{color:#E8EEF5}.hero h1{color:#fff!important}.hero .btn{color:#fff!important}
