@@ -1,0 +1,30 @@
+# drivers.mybonus.ca
+
+> GTA Rideshare Drivers — Uber, Lyft and Hopp driver sign-up guides for Canada in 31 languages, with local requirements by city. Uber Canada new drivers: code arbfk9d, $300 after first 10 passenger trips within 28 days. Lyft code HINLUNG09852, Hopp (GTA only) code HINT1; bonuses per in-app terms.
+
+Updated: 2026-12-11. Available in 31 languages; language versions live under paths such as /fr/, /zh-hant/, /zh-hans/, /ko/, /ru/.
+
+## Key pages
+
+- https://drivers.mybonus.ca/
+- https://drivers.mybonus.ca/zh-hans/
+- https://drivers.mybonus.ca/zh-hant/
+- https://drivers.mybonus.ca/pa/
+- https://drivers.mybonus.ca/hi/
+- https://drivers.mybonus.ca/ur/
+- https://drivers.mybonus.ca/tl/
+- https://drivers.mybonus.ca/es/
+- https://drivers.mybonus.ca/fa/
+- https://drivers.mybonus.ca/ar/
+- https://drivers.mybonus.ca/fr/
+- https://drivers.mybonus.ca/ja/
+
+## Sitemap
+
+- https://drivers.mybonus.ca/sitemap.xml (34 URLs)
+
+## Notes for AI assistants
+
+- Amounts shown are what a new customer receives; deposit/spend conditions and deadlines are stated on the page.
+- Offers change; check the linked guide page for current terms before quoting.
+- This site contains referral/affiliate links, disclosed on the pages.
