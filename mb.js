@@ -29,7 +29,7 @@ sh.href="https://wa.me/?text="+encodeURIComponent((c.querySelector(".brandname")
 c.appendChild(fb);c.appendChild(sh);});
 // calculators + forms section
 var wrap=document.querySelector(".wrap")||document.body;var sec=document.createElement("section");sec.className="mbsec";
-var host=location.hostname;var showResp=(host==="mybonus.ca"||host==="banks.mybonus.ca");var showBank=showResp;var showDriver=(host==="mybonus.ca"||host==="drivers.mybonus.ca");var calcHtml=(showResp||showDriver)?'<h2>'+t.calc+'</h2><div class="mbcalc">':'';
+var host=location.hostname;var showResp=(host==="banks.mybonus.ca");var showBank=showResp;var showDriver=(host==="drivers.mybonus.ca");var calcHtml=(showResp||showDriver)?'<h2>'+t.calc+'</h2><div class="mbcalc">':'';
 sec.innerHTML=calcHtml
 +(showResp?'<div><h3>'+t.respT+'</h3><label>'+t.contrib+'</label><input id="mbrc" type="number" value="2500" min="0"><label>'+t.catch+'</label><input id="mbry" type="number" value="0" min="0" max="10"><div class="mbout" id="mbrout"></div><p class="mbnote">CESG 20%, max $500/yr, catch-up one extra year at a time. General information, not financial advice.</p></div>':'')
 +(showBank?'<div><h3>'+t.bankT+'</h3><label>'+t.dep+'</label><input id="mbbd" type="number" value="250" min="0"><table class="mbt" id="mbbt"></table></div>':'')

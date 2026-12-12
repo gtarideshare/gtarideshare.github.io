@@ -36,8 +36,7 @@ footer{background:var(--navy);color:#DCE6F0;padding:28px 20px}footer a{color:#ff
 .card a:not(.btn),.topcard a:not(.btn),.mbsec a:not(.btn){color:#0E7C5B}
 .card .codebox a,.mbsec .codebox a{color:#0B2A4A!important}
 
-/* mobile scroll fix: closed drawer must not intercept touch / create overflow */
-html,body{overflow-x:clip!important;max-width:100%}
-body{touch-action:pan-y;-webkit-overflow-scrolling:touch}
+
+/* mbnav-clean */
+html,body{overflow:visible;-webkit-overflow-scrolling:touch}
 img,table,iframe{max-width:100%}
-@media(max-width:900px){.mbnav{visibility:hidden!important;pointer-events:none!important}.mbnav.open{visibility:visible!important;pointer-events:auto!important}}

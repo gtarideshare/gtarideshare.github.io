@@ -92,22 +92,20 @@ footer{background:var(--navy);color:#cfe3ff;padding:26px 20px;text-align:center;
 footer a{color:#fff}
 </style>
 <!--mbnav--><style>
+header{position:relative}
 .mbnav{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
 .mbnav a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:7px 9px;border-radius:8px;white-space:nowrap}
 .mbnav a:hover{background:#12325e}
 .mbburger{display:none;background:none;border:0;color:#fff;font-size:1.55rem;line-height:1;cursor:pointer;padding:6px 8px}
+.mbclose{display:none}
 @media(max-width:900px){
 .mbburger{display:block;margin-inline-start:auto}
-.mbnav{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(86vw,340px);background:#050b14;z-index:999;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:64px 22px 22px;transform:translateX(105%);transition:transform .28s ease;box-shadow:-8px 0 30px rgba(0,0,0,.35);overflow-y:auto}
-[dir=rtl] .mbnav{transform:translateX(-105%);box-shadow:8px 0 30px rgba(0,0,0,.35)}
-.mbnav.open{transform:translateX(0)!important}
-.mbnav a{color:#fff;font-size:1.05rem;padding:16px 4px;border-bottom:1px solid #26313f;border-radius:0}
-.mbnav a:hover{background:none;text-decoration:underline}
-.mbclose{position:absolute;top:14px;inset-inline-end:16px;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer;line-height:1}
+.mbnav{display:none;position:absolute;top:100%;left:0;right:0;background:#0B2A4A;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:0;padding:8px 16px 16px;z-index:50;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.mbnav.open{display:flex}
+.mbnav a{color:#fff;font-size:1.05rem;padding:14px 4px;border-bottom:1px solid #26313f;border-radius:0;white-space:normal}
 }
-@media(min-width:901px){.mbclose{display:none}}
 </style>
-<!-- pwa-v1 --><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#014c2e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/svg+xml" href="/icon-192.svg"><link rel="apple-touch-icon" href="/icon-192.svg"><link rel="stylesheet" href="mb.css"></head>
+<!-- pwa-v1 --><link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#014c2e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="icon" type="image/svg+xml" href="/icon-192.svg"><link rel="apple-touch-icon" href="/icon-192.svg"><link rel="stylesheet" href="mb.css?v=20261211b"></head>
 <body>
 <header>
 <div class="brand">🚗 GTA Rideshare Drivers</div>
@@ -212,5 +210,5 @@ footer a{color:#fff}
 <!--cross-links--><nav aria-label="Our other sites" style="margin-top:14px"><p style="margin:0 0 6px"><strong>Our other sites</strong></p><p style="margin:0"><a href="https://mybonus.ca/">MyBonus.ca — Canadian money-saving guides</a> · <a href="https://superpatch.mybonus.ca/">Super Patch Markham</a> · <a href="https://tours.mybonus.ca/">GTA Private Car Tours — private car tours from Toronto</a> · <a href="https://phone.mybonus.ca/">Cheap phone plan guide</a> · <a href="https://cashback.mybonus.ca/">Cashback.mybonus.ca — Compare cash back sites</a> · <a href="https://www.youtube.com/@SleepDriftASMRsounds">SleepDrift ASMR — sleep sounds on YouTube</a></p></nav><!--/cross-links-->
 </footer>
 <script>(function(){var b=document.querySelector('.mbburger'),n=document.querySelector('.mbnav');if(!b||!n)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}b.addEventListener('click',function(){set(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a,.mbclose'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
-<!-- pwa-v1 --><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script><script src="mb.js" defer></script></body>
+<!-- pwa-v1 --><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script><script src="mb.js?v=20261211b" defer></script></body>
 </html>
