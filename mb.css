@@ -53,4 +53,29 @@ html,body{overflow:visible!important;height:auto!important;position:static!impor
 .card,.mbsec,section{color:#16283C}
 .card p,.mbsec p{color:#334155}
 
-header strong{color:#FBBF24!important}.hero *{color:#E8EEF5}.hero h1{color:#fff!important}.hero .btn{color:#fff!important}
+/* strong-inherit 20261211e */
+strong,b,em,i{color:inherit!important}
+.warn,.alert,.note,.callout,.notice,[class*=warn],[class*=alert]{color:#5A341F!important}
+.warn *, .alert *, .note *, .callout *, .notice *{color:inherit!important}
+.warn a,.alert a,.note a,.callout a,.notice a{color:#0E7C5B!important}
+.card strong,.mbsec strong,section strong{color:inherit!important}
+.hero .warn,.hero .alert,.hero .note{color:#5A341F!important}
+.hero .warn *, .hero .alert *, .hero .note *{color:inherit!important}
+
+/* exhaustive-contrast 20261211e */
+strong,b,em,i{color:inherit!important}
+.card,.mbsec,.warn,.alert,.note,.callout,.notice,details,table,.codebox{background-color:#fff;color:#16283C}
+.warn,.alert,.note,.callout,.notice{background-color:#FFF4E5!important;color:#5A341F!important}
+.card *:not(.btn),.mbsec *:not(.btn),details *:not(.btn),table *:not(.btn){color:#16283C!important}
+.card a:not(.btn),.mbsec a:not(.btn),details a:not(.btn){color:#0E7C5B!important}
+.warn *, .alert *, .note *, .callout *, .notice *{color:#5A341F!important}
+.warn a,.alert a,.note a,.callout a,.notice a{color:#0E7C5B!important}
+.codebox,.codebox *{color:#0B2A4A!important;background-color:#EEF4F1}
+.hero,header,footer{background-color:#0B2A4A}
+.hero *:not(.btn):not(.warn):not(.card),header *:not(.btn),footer *:not(.btn){color:#E8EEF5!important}
+.hero h1,.hero h2,header h1,footer h2{color:#fff!important}
+.hero .warn,.hero .warn *,.hero .card,.hero .card *:not(.btn),.hero .codebox,.hero .codebox *{color:#5A341F!important}
+.hero .card *:not(.btn){color:#16283C!important}
+.hero .btn,header .btn,.btn{color:#fff!important}
+.mbburger{color:#fff!important}
+html,body{overflow:visible!important;height:auto!important;position:static!important}
