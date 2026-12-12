@@ -79,3 +79,7 @@ strong,b,em,i{color:inherit!important}
 .hero .btn,header .btn,.btn{color:#fff!important}
 .mbburger{color:#fff!important}
 html,body{overflow:visible!important;height:auto!important;position:static!important}
+
+input,select,textarea{color:#16283C!important;background-color:#fff!important}
+.langpick{color:#fff!important;background-color:#12325E!important}
+header select:not(.langpick){color:#16283C!important;background-color:#fff!important}
