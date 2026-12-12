@@ -29,3 +29,9 @@ footer{background:var(--navy);color:#DCE6F0;padding:28px 20px}footer a{color:#ff
 .codebox .code{color:var(--navy)!important;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:800;letter-spacing:2px;font-size:1.3rem}
 .mbfav,.mbshare{display:inline-flex!important;width:auto!important;align-items:center;gap:6px;padding:7px 14px!important;font-size:.92rem;color:var(--navy);text-decoration:none}
 .mbshare{color:#0E7C5B!important;font-weight:650}
+
+/* link contrast in light dashed/code boxes */
+.codebox a,.codebox a:visited,.guidelink a,.text-link{color:#0B2A4A!important;text-decoration:underline!important;font-weight:700;word-break:break-all;overflow-wrap:anywhere}
+.codebox{word-break:break-word;overflow-wrap:anywhere}
+.card a:not(.btn),.topcard a:not(.btn),.mbsec a:not(.btn){color:#0E7C5B}
+.card .codebox a,.mbsec .codebox a{color:#0B2A4A!important}
